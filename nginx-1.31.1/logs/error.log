@@ -1,0 +1,3 @@
+2026/06/07 11:46:29 [emerg] 18264#23348: "split_clients" directive is not allowed here in D:\Telkom\Tugas\Semester 5\IAE\cobalagi\ProyekIAETicketing-main\loadbalancer\nginx-1.31.1/conf/nginx.conf:6
+2026/06/07 11:47:48 [emerg] 34212#13836: "split_clients" directive is not allowed here in D:\Telkom\Tugas\Semester 5\IAE\cobalagi\ProyekIAETicketing-main\loadbalancer\nginx-1.31.1/conf/nginx.conf:6
+2026/06/07 12:01:46 [notice] 6764#32368: signal process started
